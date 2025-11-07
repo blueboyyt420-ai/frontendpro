@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeedbackHub - Student Feedback System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <button class="mobile-menu-btn" onclick="toggleSidebar()">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="logo">
+                <div class="logo-icon">FB</div>
+                <span class="logo-text">FeedbackHub</span>
+            </div>
+
+            <nav class="desktop-nav">
+                <button class="nav-btn active" onclick="showPage('home')">Home</button>
+                <button class="nav-btn" onclick="showPage('about')">About Us</button>
+                <button class="nav-btn" onclick="showPage('services')">Services</button>
+                <button class="nav-btn" onclick="showPage('admin')">Admin</button>
+                <button class="nav-btn" onclick="showPage('registration')">Register</button>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="profile-btn">
+                    <i class="fas fa-user"></i>
+                    <span>Profile</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span>Menu</span>
+            <button class="close-btn" onclick="toggleSidebar()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <button class="sidebar-btn active" onclick="showPage('home')">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </button>
+            <button class="sidebar-btn" onclick="showPage('about')">
+                <i class="fas fa-users"></i>
+                <span>About Us</span>
+            </button>
+            <button class="sidebar-btn" onclick="showPage('services')">
+                <i class="fas fa-book"></i>
+                <span>Services</span>
+            </button>
+            <button class="sidebar-btn" onclick="showPage('admin')">
+                <i class="fas fa-cog"></i>
+                <span>Admin Panel</span>
+            </button>
+            <button class="sidebar-btn" onclick="showPage('registration')">
+                <i class="fas fa-user-plus"></i>
+                <span>User Registration</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="quick-access">
+                <h3>Quick Access</h3>
+                <p>Submit feedback or view analytics</p>
+                <button class="btn-primary">Give Feedback</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Transform Education with <span class="highlight">Smart Feedback</span></h1>
+                        <p>Collect, analyze, and act on student feedback to create better learning experiences for everyone.</p>
+                        <div class="hero-buttons">
+                            <button class="btn-primary">Get Started Today</button>
+                            <button class="btn-secondary">Watch Demo</button>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-grid">
+                            <div class="stat-item">
+                                <div class="stat-value">98%</div>
+                                <div class="stat-label">Satisfaction Rate</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">50K+</div>
+                                <div class="stat-label">Active Students</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">1.2K</div>
+                                <div class="stat-label">Instructors</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">24/7</div>
+                                <div class="stat-label">Support</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-cards">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="icon-wrapper blue">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <span class="trend">+12%</span>
+                    </div>
+                    <h3>45,283</h3>
+                    <p>Total Students</p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <div class="icon-wrapper green">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <span class="trend">+8%</span>
+                    </div>
+                    <h3>1,247</h3>
+                    <p>Active Courses</p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <div class="icon-wrapper yellow">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="trend">+0.3</span>
+                    </div>
+                    <h3>4.8/5</h3>
+                    <p>Avg Rating</p>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <div class="icon-wrapper purple">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <span class="trend">+5%</span>
+                    </div>
+                    <h3>89%</h3>
+                    <p>Completion Rate</p>
+                </div>
+            </div>
+
+            <!-- Expert Sessions Table -->
+            <div class="table-section">
+                <div class="section-header">
+                    <h2>Expert Sessions & Workshops</h2>
+                    <p>Register for upcoming sessions with industry experts</p>
+                </div>
+                
+                <div class="table-container">
+                    <table class="experts-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Mode</th>
+                                <th>Track</th>
+                                <th>Topic</th>
+                                <th>Expert</th>
+                                <th>Rating</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2024-01-15</td>
+                                <td><span class="badge online">Online</span></td>
+                                <td>Web Development</td>
+                                <td>React Best Practices</td>
+                                <td>
+                                    <div class="expert-info">
+                                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Dr. Sarah Johnson" class="expert-image">
+                                        <div>
+                                            <div class="expert-name">Dr. Sarah Johnson</div>
+                                            <div class="expert-exp">10+ years</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.9</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn-action">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Click Here
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024-01-20</td>
+                                <td><span class="badge hybrid">Hybrid</span></td>
+                                <td>Data Science</td>
+                                <td>Machine Learning Fundamentals</td>
+                                <td>
+                                    <div class="expert-info">
+                                        <img src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Prof. Michael Chen" class="expert-image">
+                                        <div>
+                                            <div class="expert-name">Prof. Michael Chen</div>
+                                            <div class="expert-exp">15+ years</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn-action">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Click Here
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024-01-25</td>
+                                <td><span class="badge in-person">In-Person</span></td>
+                                <td>UI/UX Design</td>
+                                <td>Design Systems & Accessibility</td>
+                                <td>
+                                    <div class="expert-info">
+                                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Emma Rodriguez" class="expert-image">
+                                        <div>
+                                            <div class="expert-name">Emma Rodriguez</div>
+                                            <div class="expert-exp">8+ years</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.7</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn-action">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Click Here
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024-02-01</td>
+                                <td><span class="badge online">Online</span></td>
+                                <td>DevOps</td>
+                                <td>Cloud Architecture & Security</td>
+                                <td>
+                                    <div class="expert-info">
+                                        <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=150" alt="James Wilson" class="expert-image">
+                                        <div>
+                                            <div class="expert-name">James Wilson</div>
+                                            <div class="expert-exp">12+ years</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.9</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn-action">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Click Here
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024-02-10</td>
+                                <td><span class="badge hybrid">Hybrid</span></td>
+                                <td>Mobile Development</td>
+                                <td>Cross-Platform App Development</td>
+                                <td>
+                                    <div class="expert-info">
+                                        <img src="https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Dr. Lisa Park" class="expert-image">
+                                        <div>
+                                            <div class="expert-name">Dr. Lisa Park</div>
+                                            <div class="expert-exp">9+ years</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.6</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn-action">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        Click Here
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="action-cards">
+                <div class="action-card green">
+                    <h3>Give Feedback</h3>
+                    <p>Share your thoughts about courses and instructors</p>
+                    <button class="btn-white">Start Feedback</button>
+                </div>
+                <div class="action-card purple">
+                    <h3>View Analytics</h3>
+                    <p>Check feedback trends and insights</p>
+                    <button class="btn-white">View Reports</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Us Page -->
+        <div id="about" class="page">
+            <div class="page-header">
+                <h1>About FeedbackHub</h1>
+                <p>We're revolutionizing how educational institutions collect, analyze, and act on student feedback to create better learning experiences for everyone involved.</p>
+            </div>
+
+            <div class="mission-vision">
+                <div class="card">
+                    <h2>Our Mission</h2>
+                    <p>To bridge the gap between students and educators by providing a comprehensive platform that captures authentic feedback, generates actionable insights, and drives meaningful improvements in educational quality.</p>
+                    <div class="quote">
+                        <p>"Education improves when every voice is heard and every insight is valued."</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h2>Our Vision</h2>
+                    <p>A world where every educational institution has the tools and insights needed to continuously improve, where student voices drive positive change, and where learning experiences are optimized for success.</p>
+                    <div class="quote green">
+                        <p>"Empowering education through intelligent feedback systems."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="values-section">
+                <h2>Our Values</h2>
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Mission Driven</h3>
+                        <p>Committed to improving educational outcomes through data-driven feedback systems</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Student Centered</h3>
+                        <p>Every decision we make prioritizes the student learning experience</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Excellence</h3>
+                        <p>Maintaining the highest standards in product quality and customer service</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovation</h3>
+                        <p>Continuously exploring new ways to enhance educational feedback processes</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-section">
+                <h2>Meet Our Team</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Dr. Emily Johnson" class="team-image">
+                        <h3>Dr. Emily Johnson</h3>
+                        <p class="role">CEO & Co-Founder</p>
+                        <p class="bio">Former education technology researcher with 15 years of experience</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Michael Chen" class="team-image">
+                        <h3>Michael Chen</h3>
+                        <p class="role">CTO & Co-Founder</p>
+                        <p class="bio">Software architect specializing in educational platforms</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Sarah Rodriguez" class="team-image">
+                        <h3>Sarah Rodriguez</h3>
+                        <p class="role">Head of UX Research</p>
+                        <p class="bio">User experience expert focused on educational accessibility</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=300" alt="David Park" class="team-image">
+                        <h3>David Park</h3>
+                        <p class="role">Data Science Lead</p>
+                        <p class="bio">Analytics expert helping institutions understand feedback patterns</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="impact-section">
+                <h2>Our Impact</h2>
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <div class="impact-value">500+</div>
+                        <div class="impact-label">Educational Institutions</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-value">50K+</div>
+                        <div class="impact-label">Active Students</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-value">1.2M+</div>
+                        <div class="impact-label">Feedback Responses</div>
+                    </div>
+                    <div class="impact-stat">
+                        <div class="impact-value">98%</div>
+                        <div class="impact-label">Satisfaction Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Page -->
+        <div id="services" class="page">
+            <div class="page-header">
+                <h1>Our Services</h1>
+                <p>Comprehensive solutions to transform how your institution collects, analyzes, and acts on student feedback for better educational outcomes.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Feedback Analytics</h3>
+                    <p>Advanced analytics and reporting tools to understand student feedback patterns and trends.</p>
+                    <ul>
+                        <li>Real-time dashboards</li>
+                        <li>Custom reports</li>
+                        <li>Trend analysis</li>
+                        <li>Export capabilities</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Student Management</h3>
+                    <p>Comprehensive student management system with course tracking and progress monitoring.</p>
+                    <ul>
+                        <li>Student profiles</li>
+                        <li>Course enrollment</li>
+                        <li>Progress tracking</li>
+                        <li>Communication tools</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Form Builder</h3>
+                    <p>Create custom feedback forms with our intuitive drag-and-drop form builder.</p>
+                    <ul>
+                        <li>Drag & drop interface</li>
+                        <li>Question templates</li>
+                        <li>Conditional logic</li>
+                        <li>Multi-format support</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Course Integration</h3>
+                    <p>Seamlessly integrate with existing learning management systems and course platforms.</p>
+                    <ul>
+                        <li>LMS integration</li>
+                        <li>API access</li>
+                        <li>Single sign-on</li>
+                        <li>Data synchronization</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Data Security</h3>
+                    <p>Enterprise-grade security ensuring your data is protected with the highest standards.</p>
+                    <ul>
+                        <li>End-to-end encryption</li>
+                        <li>GDPR compliance</li>
+                        <li>Regular audits</li>
+                        <li>Secure hosting</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock technical support and customer service for all your needs.</p>
+                    <ul>
+                        <li>24/7 availability</li>
+                        <li>Expert assistance</li>
+                        <li>Training resources</li>
+                        <li>Community forums</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pricing-section">
+                <h2>Choose Your Plan</h2>
+                <p>Flexible pricing options to fit institutions of all sizes, from small schools to large universities.</p>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Basic</h3>
+                        <div class="price">
+                            <span class="amount">$29</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>Perfect for small institutions getting started</p>
+                        <ul>
+                            <li>Up to 500 students</li>
+                            <li>Basic feedback forms</li>
+                            <li>Standard analytics</li>
+                            <li>Email support</li>
+                            <li>Mobile app access</li>
+                        </ul>
+                        <button class="btn-outline">Get Started</button>
+                    </div>
+                    <div class="pricing-card popular">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3>Professional</h3>
+                        <div class="price">
+                            <span class="amount">$79</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>Ideal for growing educational institutions</p>
+                        <ul>
+                            <li>Up to 2,000 students</li>
+                            <li>Advanced form builder</li>
+                            <li>Custom analytics</li>
+                            <li>Priority support</li>
+                            <li>API access</li>
+                            <li>LMS integration</li>
+                        </ul>
+                        <button class="btn-primary">Get Started</button>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="amount">Custom</span>
+                        </div>
+                        <p>For large institutions with specific needs</p>
+                        <ul>
+                            <li>Unlimited students</li>
+                            <li>White-label solution</li>
+                            <li>Advanced security</li>
+                            <li>Dedicated support</li>
+                            <li>Custom integrations</li>
+                            <li>Training & onboarding</li>
+                        </ul>
+                        <button class="btn-outline">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admin Page -->
+        <div id="admin" class="page">
+            <div class="admin-header">
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Manage feedback forms, analyze data, and monitor system performance</p>
+                </div>
+                <div class="admin-actions">
+                    <button class="btn-primary">
+                        <i class="fas fa-download"></i>
+                        Export Data
+                    </button>
+                    <button class="btn-outline">Create Form</button>
+                </div>
+            </div>
+
+            <div class="admin-stats">
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <div class="icon-wrapper blue">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <span class="trend">+12%</span>
+                    </div>
+                    <h3>2,847</h3>
+                    <p>Total Students</p>
+                </div>
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <div class="icon-wrapper green">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <span class="trend">+8%</span>
+                    </div>
+                    <h3>156</h3>
+                    <p>Active Courses</p>
+                </div>
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <div class="icon-wrapper purple">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <span class="trend">+15%</span>
+                    </div>
+                    <h3>89</h3>
+                    <p>Feedback Forms</p>
+                </div>
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <div class="icon-wrapper yellow">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <span class="trend">+5%</span>
+                    </div>
+                    <h3>94%</h3>
+                    <p>Response Rate</p>
+                </div>
+            </div>
+
+            <div class="admin-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="showAdminTab('dashboard')">Dashboard</button>
+                    <button class="tab-btn" onclick="showAdminTab('feedback')">Feedback Management</button>
+                    <button class="tab-btn" onclick="showAdminTab('students')">Student Management</button>
+                    <button class="tab-btn" onclick="showAdminTab('analytics')">Analytics</button>
+                </div>
+
+                <div class="tab-content">
+                    <div id="admin-dashboard" class="tab-pane active">
+                        <div class="dashboard-grid">
+                            <div class="dashboard-card">
+                                <h3>Recent Activity</h3>
+                                <div class="activity-list">
+                                    <div class="activity-item">
+                                        <div class="activity-dot"></div>
+                                        <p>New feedback submitted for "React Fundamentals"</p>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-dot"></div>
+                                        <p>Course "Machine Learning" rating improved to 4.6</p>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-dot"></div>
+                                        <p>45 new student registrations this week</p>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-dot"></div>
+                                        <p>Feedback form "Course Satisfaction" updated</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dashboard-card">
+                                <h3>Quick Actions</h3>
+                                <div class="quick-actions">
+                                    <button class="quick-action">
+                                        <div class="action-title">Create Form</div>
+                                        <div class="action-desc">New feedback form</div>
+                                    </button>
+                                    <button class="quick-action">
+                                        <div class="action-title">View Reports</div>
+                                        <div class="action-desc">Analytics dashboard</div>
+                                    </button>
+                                    <button class="quick-action">
+                                        <div class="action-title">Manage Users</div>
+                                        <div class="action-desc">User permissions</div>
+                                    </button>
+                                    <button class="quick-action">
+                                        <div class="action-title">System Settings</div>
+                                        <div class="action-desc">Configuration</div>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="admin-feedback" class="tab-pane">
+                        <div class="search-bar">
+                            <div class="search-input">
+                                <i class="fas fa-search"></i>
+                                <input type="text" placeholder="Search courses or instructors...">
+                            </div>
+                            <button class="btn-outline">
+                                <i class="fas fa-filter"></i>
+                                Filter
+                            </button>
+                        </div>
+                        
+                        <div class="feedback-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Course</th>
+                                        <th>Instructor</th>
+                                        <th>Rating</th>
+                                        <th>Responses</th>
+                                        <th>Date</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>React Fundamentals</td>
+                                        <td>Dr. Sarah Johnson</td>
+                                        <td><span class="rating-badge">4.8</span></td>
+                                        <td>145</td>
+                                        <td>2024-01-15</td>
+                                        <td>
+                                            <button class="btn-view">
+                                                <i class="fas fa-eye"></i>
+                                                View
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Machine Learning Basics</td>
+                                        <td>Prof. Michael Chen</td>
+                                        <td><span class="rating-badge">4.6</span></td>
+                                        <td>98</td>
+                                        <td>2024-01-14</td>
+                                        <td>
+                                            <button class="btn-view">
+                                                <i class="fas fa-eye"></i>
+                                                View
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div id="admin-students" class="tab-pane">
+                        <div class="students-header">
+                            <div class="search-input">
+                                <i class="fas fa-search"></i>
+                                <input type="text" placeholder="Search students...">
+                            </div>
+                            <button class="btn-primary">Add Student</button>
+                        </div>
+                        
+                        <div class="students-list">
+                            <div class="student-item">
+                                <div class="student-avatar">AJ</div>
+                                <div class="student-info">
+                                    <h4>Alex Johnson</h4>
+                                    <p>alex.johnson@email.com</p>
+                                </div>
+                                <div class="student-stats">
+                                    <div class="stat">
+                                        <div class="stat-value">3</div>
+                                        <div class="stat-label">Courses</div>
+                                    </div>
+                                    <div class="stat">
+                                        <div class="stat-value">2024-01-15</div>
+                                        <div class="stat-label">Last Active</div>
+                                    </div>
+                                    <span class="status active">Active</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="admin-analytics" class="tab-pane">
+                        <div class="analytics-grid">
+                            <div class="analytics-card">
+                                <h3>Feedback Trends</h3>
+                                <div class="chart-placeholder">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <p>Analytics charts would be displayed here</p>
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h3>Response Rates</h3>
+                                <div class="response-rates">
+                                    <div class="rate-item">
+                                        <span>This Month</span>
+                                        <span>94%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 94%"></div>
+                                    </div>
+                                    <div class="rate-item">
+                                        <span>Last Month</span>
+                                        <span>89%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress gray" style="width: 89%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- User Registration Page -->
+        <div id="registration" class="page">
+            <div class="page-header">
+                <h1>Join FeedbackHub</h1>
+                <p>Create your account or sign in to start providing valuable feedback</p>
+            </div>
+
+            <div class="form-toggle">
+                <button class="toggle-btn active" onclick="showForm('register')">Register</button>
+                <button class="toggle-btn" onclick="showForm('login')">Login</button>
+            </div>
+
+            <div class="registration-container">
+                <div class="form-section">
+                    <!-- Registration Form -->
+                    <div id="register-form" class="auth-form active">
+                        <div class="form-header">
+                            <i class="fas fa-user-plus"></i>
+                            <h2>Create Account</h2>
+                        </div>
+                        
+                        <form>
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-envelope"></i>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" id="password" name="password" placeholder="Create a password" required>
+                                    <button type="button" class="toggle-password" onclick="togglePassword('password')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="confirm-password">Confirm Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                                    <button type="button" class="toggle-password" onclick="togglePassword('confirm-password')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="terms" required>
+                                <label for="terms">
+                                    I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn-primary full-width">Create Account</button>
+                        </form>
+                    </div>
+
+                    <!-- Login Form -->
+                    <div id="login-form" class="auth-form">
+                        <div class="form-header">
+                            <i class="fas fa-sign-in-alt"></i>
+                            <h2>Welcome Back</h2>
+                        </div>
+                        
+                        <form>
+                            <div class="form-group">
+                                <label for="login-email">Email Address or Username</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-envelope"></i>
+                                    <input type="text" id="login-email" name="login-email" placeholder="Enter your email or username" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="login-password">Password</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" id="login-password" name="login-password" placeholder="Enter your password" required>
+                                    <button type="button" class="toggle-password" onclick="togglePassword('login-password')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-options">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="remember">
+                                    <label for="remember">Remember me</label>
+                                </div>
+                                <a href="#" class="forgot-password">Forgot password?</a>
+                            </div>
+
+                            <button type="submit" class="btn-primary full-width">Sign In</button>
+                        </form>
+                    </div>
+
+                    <div class="form-footer">
+                        <p id="form-switch-text">Already have an account? <button onclick="switchForm()" class="link-btn">Sign in</button></p>
+                    </div>
+                </div>
+
+                <div class="benefits-section">
+                    <div class="benefits-card">
+                        <h3>Why Join FeedbackHub?</h3>
+                        <ul class="benefits-list">
+                            <li>Share your thoughts and help improve educational quality</li>
+                            <li>Access personalized feedback analytics and insights</li>
+                            <li>Connect with peers and instructors in a collaborative environment</li>
+                            <li>Track your learning progress and course completion</li>
+                            <li>Get early access to new features and updates</li>
+                        </ul>
+                    </div>
+
+                    <div class="testimonials-card">
+                        <h3>Trusted by Students</h3>
+                        <div class="testimonial">
+                            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=60" alt="Student" class="testimonial-image">
+                            <div class="testimonial-content">
+                                <p>"FeedbackHub made it so easy to share my thoughts about courses. The interface is intuitive!"</p>
+                                <cite>- Sarah K., Computer Science</cite>
+                            </div>
+                        </div>
+                        <div class="testimonial">
+                            <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=60" alt="Student" class="testimonial-image">
+                            <div class="testimonial-content">
+                                <p>"Great platform for connecting with instructors and getting course improvements implemented."</p>
+                                <cite>- Mike D., Business Administration</cite>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">FB</div>
+                        <span class="logo-text">FeedbackHub</span>
+                    </div>
+                    <p>Transforming education through intelligent feedback systems. Helping institutions create better learning experiences for all.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                        <li><a href="#" onclick="showPage('services')">Services</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Feedback Analytics</a></li>
+                        <li><a href="#">Student Management</a></li>
+                        <li><a href="#">Form Builder</a></li>
+                        <li><a href="#">Course Integration</a></li>
+                        <li><a href="#">Data Security</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>support@feedbackhub.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Education Ave,<br>Learning City, LC 12345</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 FeedbackHub. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
